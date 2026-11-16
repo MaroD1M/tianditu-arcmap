@@ -2,7 +2,7 @@
 
 [![Build](https://github.com/MaroD1M/tianditu-arcmap/actions/workflows/build.yml/badge.svg)](https://github.com/MaroD1M/tianditu-arcmap/actions/workflows/build.yml)
 [![Release](https://img.shields.io/github/v/release/MaroD1M/tianditu-arcmap?display_name=tag&sort=semver)](https://github.com/MaroD1M/tianditu-arcmap/releases)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 
 一个把**天地图**（国家地理信息公共服务平台）在线底图加载到 **ArcMap** 的图形化工具。
 
@@ -30,6 +30,7 @@
 - [打包成 exe](#打包成-exe)
 - [Windows/SmartScreen 提示怎么办](#windowssmartscreen-提示怎么办)
 - [代码签名](#代码签名)
+- [自动构建与发布](#自动构建与发布)
 - [常见问题](#常见问题)
 - [隐私与安全](#隐私与安全)
 - [技术说明](#技术说明)
@@ -308,6 +309,13 @@ SmartScreen 的“未知发布者”只能靠**代码签名**根治。常见方�
 
 ---
 
+## 自动构建与发布
+
+- 普通分支推送**不会**触发构建或发布。
+- 只有创建新的 `v*` 版本标签（例如 `v2.0.4`）才会触发 Windows exe 构建、生成
+  `SHA256SUMS.txt` 并发布 GitHub Release。
+- Pull Request 仅运行构建校验，不发布 Release；也可通过 Actions 页面手动触发。
+
 ## 常见问题
 
 <details>
@@ -449,7 +457,7 @@ tianditu-arcmap/
 ├── icon.ico             # 程序 / 托盘图标（多尺寸 16~256）
 ├── icon.png             # 图标源图（PNG，便于重新生成 ico / 非 Windows 窗口图标）
 ├── README.md            # 本文件
-├── LICENSE              # MIT
+├── LICENSE              # AGPL-3.0
 ├── .gitignore
 ├── docs/
 │   ├── 使用说明.md       # 详细使用文档（面向用户）
@@ -517,7 +525,11 @@ python tools/preview.py --scale 2.0  # 更大更清晰
 
 ## 许可证
 
-[MIT](LICENSE)
+Copyright (c) 2025-2026 MaroD1M
+
+本项目使用 [GNU Affero General Public License v3.0（AGPL-3.0）](LICENSE) 发布。
+你可以自由使用、修改和分发本项目，但分发衍生作品或通过网络向用户提供服务时，
+必须按 AGPL-3.0 的要求提供完整对应源码。详见 [LICENSE](LICENSE)。
 
 本工具仅作为访问天地图公开服务的客户端，地图数据的版权与使用条款
 归[天地图](https://www.tianditu.gov.cn/)及其服务提供方所有，请遵守其服务条款。
