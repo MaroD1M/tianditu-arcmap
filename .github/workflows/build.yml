@@ -66,6 +66,7 @@ jobs:
             dist/Tianditu-ArcMap-Loader.exe
             dist/Tianditu-ArcMap-Loader-portable.zip
           if-no-files-found: error
+          retention-days: 7
 
       - name: Generate checksums
         if: startsWith(github.ref, 'refs/tags/')

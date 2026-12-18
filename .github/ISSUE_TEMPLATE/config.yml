@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用说明与常见问题
+    url: https://github.com/MaroD1M/tianditu-arcmap/blob/main/README.md
+    about: 部署、密钥、缓存、托盘和常见问题排查
+  - name: 文档目录
+    url: https://github.com/MaroD1M/tianditu-arcmap/tree/main/docs
+    about: 使用说明、打包说明和技术手册
+  - name: 安全报告
+    url: https://github.com/MaroD1M/tianditu-arcmap/security/advisories/new
+    about: 请勿在公开 Issue 中提交安全问题或天地图密钥
